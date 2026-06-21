@@ -4,20 +4,20 @@ using Microsoft.EntityFrameworkCore;
 namespace Kolos_APBD_Poprawa.entities;
 
 [Table("Visit_Service")]
-[PrimaryKey(nameof(Visits), nameof(Services))]
+[PrimaryKey(nameof(VisitId), nameof(ServiceId))]
 public class VisitServices
 {
     
     [ForeignKey(nameof(Services))]
-    public int service_id { get; set; }
+    public int ServiceId { get; set; }
     
     [ForeignKey(nameof(Visits))]
-    public int visit_id { get; set; }
+    public int VisitId { get; set; }
     
     [Column(TypeName = "numeric(10, 2)")]
-    public double service_fee {get; set;}
+    public double ServiceFee {get; set;}
     
-    public Visits visit { get; set; } = null!;
+    public Visits Visit { get; set; } = null!;
     
-    public Services service { get; set; } = null!;
+    public Services Service { get; set; } = null!;
 }

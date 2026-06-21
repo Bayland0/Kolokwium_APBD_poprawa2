@@ -9,14 +9,18 @@ public class Client
 {
     
     [Key]
-    public int client_id { get; set; }
+    public int ClientId { get; set; }
 
-    [MaxLength(100)] public string first_name { get; set; } = null!;
+    [MaxLength(100)] public string FirstName { get; set; } = null!;
 
-    [MaxLength(100)] public string last_name { get; set; } = null!;
+    [MaxLength(100)] public string LastName { get; set; } = null!;
     
     [Column(TypeName = "datetime")]
-    public DateTime? created_at { get; set; }
-
-    public ICollection<Visits> visits { get; set; } = [];
+    public DateTime? CreatedAt { get; set; }
+    
+    
+    [Column(TypeName = "datetime")]
+    public DateTime? DateOfBirth { get; set; }
+    
+    public ICollection<Visits> Visits { get; set; } = [];
 }

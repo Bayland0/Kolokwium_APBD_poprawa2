@@ -18,13 +18,13 @@ public class ApiController : ControllerBase
 
     
     
-    [HttpGet("visits")]
-    public async Task<IActionResult> getProfessors([FromQuery] int? visitId)
+    [HttpGet("{visits:int}")]
+    public async Task<IActionResult> getProfessors([FromQuery] int visitId)
     {
         try
         {
 
-            return Ok();
+            return Ok(await dbService.GetVisitsInfo(visitId));
         }
         catch (NotFoundException)
         {
@@ -36,6 +36,7 @@ public class ApiController : ControllerBase
         }
     }
     
+   
     [HttpPost("visits")]
     public async Task createCourse(AddVisitDto dto)
     {

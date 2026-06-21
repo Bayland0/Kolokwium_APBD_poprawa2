@@ -7,14 +7,14 @@ namespace Kolos_APBD_Poprawa.entities;
 public class Mechanic
 {
     [Key]
-    public int mechanic_id { get; set; }
+    public int MechanicId { get; set; }
     
-    [MaxLength(100)] public string first_name { get; set; } = null!;
+    [MaxLength(100)] public string FirstName { get; set; } = null!;
 
-    [MaxLength(100)] public string last_name { get; set; } = null!;
+    [MaxLength(100)] public string LastName { get; set; } = null!;
     
-    [MaxLength(14)] public string licence_number { get; set; } = null!;
+    [MaxLength(14)] public string LicenceNumber { get; set; } = null!;
     
-    public ICollection<Visits> visits { get; set; } = [];
+    public ICollection<Visits> Visits { get; set; } = [];
     
 }

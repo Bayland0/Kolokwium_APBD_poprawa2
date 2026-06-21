@@ -7,13 +7,13 @@ namespace Kolos_APBD_Poprawa.entities;
 public class Services
 {
     [Key]
-    public int service_id { get; set; }
+    public int ServiceId { get; set; }
     
     [MaxLength(100)]
-    public string name { get; set; } = null!;
+    public string Name { get; set; } = null!;
     
     [Column(TypeName = "numeric(10, 2)")]
-    public double base_fee {get; set;}
+    public double BaseFee {get; set;}
     
-    public ICollection<Visits> visits { get; set; } = [];
+    public ICollection<Visits> Visits { get; set; } = [];
 }

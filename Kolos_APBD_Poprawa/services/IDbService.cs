@@ -4,6 +4,6 @@ namespace Kolos_APBD_Poprawa.services;
 
 public interface IDbService
 {
-    public Task<AddVisitDto>  AddVisitDto(string lastName);
-    public Task<GetVisitsInfoDto> GetVisitsInfo();
+    public Task<GetVisitsInfoDto> GetVisitsInfo(int id);
+    public Task AddVisitDto(string lastName);
 }
