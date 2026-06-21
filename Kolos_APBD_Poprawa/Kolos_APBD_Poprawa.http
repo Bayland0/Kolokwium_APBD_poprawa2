@@ -1,0 +1,6 @@
+@Kolos_APBD_Poprawa_HostAddress = http://localhost:5286
+
+GET {{Kolos_APBD_Poprawa_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
